@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "builds": [
+    {
+      "edition": "USA (NTSC) release",
+      "xbe_sha256": "0128bbf6f86cc27307156f9206245115a9950541317d05b7037cab6ef063c84a",
+      "xbe_sha1": "0b68516a3ac825049d906adbbc523673e46e2eb0",
+      "xbe_size": 1847296,
+      "nro": "SSXTNX.nro",
+      "nro_sha256": "6d193842422821c8fe1334de0beb3128653b47decc44ba6eeedc7b7b32813ed0",
+      "settings": "SSX Tricky env.txt"
+    }
+  ]
+}
